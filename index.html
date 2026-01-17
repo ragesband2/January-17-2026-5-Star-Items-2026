@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5-Star Items 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            background: linear-gradient(90deg, #ff9a00, #ff5e00, #ff0080);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: glowText 3s infinite alternate;
+        }
+        
+        @keyframes glowText {
+            from { text-shadow: 0 0 10px #ff9a00; }
+            to { text-shadow: 0 0 20px #ff0080, 0 0 30px #ff0080; }
+        }
+        
+        .star-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+        
+        .star-table th, .star-table td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        
+        .star-table th {
+            background: rgba(255, 255, 255, 0.1);
+            font-weight: bold;
+            color: #ff9a00;
+        }
+        
+        .star-table tr:hover {
+            background: rgba(255, 255, 255, 0.05);
+        }
+        
+        .star-img {
+            width: 120px;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 10px;
+            transition: filter 2s ease, box-shadow 2s ease;
+            cursor: pointer;
+        }
+        
+        .star-img:hover {
+            filter: hue-rotate(90deg) saturate(150%);
+            box-shadow: 0 0 20px #ff0080, 0 0 40px #ff0080;
+        }
+        
+        .star-name {
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #ff9a00;
+            cursor: pointer;
+            transition: color 0.3s ease;
+        }
+        
+        .star-name:hover {
+            color: #ff0080;
+        }
+        
+        .star-rating {
+            color: #ffd700;
+            font-size: 1.5rem;
+        }
+        
+        .star-desc {
+            font-size: 0.9rem;
+            line-height: 1.4;
+            color: #e0e0e0;
+        }
+        
+        .voice-controls {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .voice-btn {
+            background: linear-gradient(90deg, #ff9a00, #ff5e00);
+            border: none;
+            color: white;
+            padding: 10px 20px;
+            margin: 0 10px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .voice-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255, 154, 0, 0.4);
+        }
+        
+        .voice-btn.active {
+            background: linear-gradient(90deg, #ff0080, #ff5e00);
+        }
+        
+        .instructions {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .glow-effect {
+            animation: glow 2s infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { box-shadow: 0 0 10px #ff9a00; }
+            to { box-shadow: 0 0 20px #ff0080, 0 0 30px #ff0080; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>5-Star Items 2026</h1>
+        
+        <div class="instructions">
+            <p>Mag-click sa mga salita o pangalan para marinig ang boses. Pumili ng boses雄 o babae sa ibaba.</p>
+        </div>
+        
+        <div class="voice-controls">
+            <button class="voice-btn" id="maleVoice">Lalaking Boses</button>
+            <button class="voice-btn" id="femaleVoice">Babaeng Boses</button>
+        </div>
+        
+        <table class="star-table">
+            <thead>
+                <tr>
+                    <th>Larawan</th>
+                    <th>Pangalan</th>
+                    <th>Rating</th>
+                    <th>Deskripsyon</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star1/120/120.jpg" alt="Star Item 1" class="star-img"></td>
+                    <td><span class="star-name clickable" data-text="Diamanteng Korona">Diamanteng Korona</span></td>
+                    <td><span class="star-rating">★★★★★</span></td>
+                    <td><span class="star-desc clickable" data-text="Isang mahiwagang korona na gawa sa pinakamalinis na diyamante. Sinasabing nagbibigay ng karunungan sa nagmamay-ari.">Isang mahiwagang korona na gawa sa pinakamalinis na diyamante. Sinasabing nagbibigay ng karunungan sa nagmamay-ari.</span></td>
+                </tr>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star2/120/120.jpg" alt="Star Item 2" class="star-img"></td>
+                    <td><span class="star-name clickable" data-text="Gintong Kalasag">Gintong Kalasag</span></td>
+                    <td><span class="star-rating">★★★★★</span></td>
+                    <td><span class="star-desc clickable" data-text="Isang kalasag na hindi masisira ng anumang sandata. Ginawa sa ginto ng mga diyos na nangangalaga sa mundo.">Isang kalasag na hindi masisira ng anumang sandata. Ginawa sa ginto ng mga diyos na nangangalaga sa mundo.</span></td>
+                </tr>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star3/120/120.jpg" alt="Star Item 3" class="star-img"></td>
+                    <td><span class="star-name clickable" data-text="Espada ng Liwanag">Espada ng Liwanag</span></td>
+                    <td><span class="star-rating">★★★★★</span></td>
+                    <td><span class="star-desc clickable" data-text="Isang espada na kumikinang ng liwanag. Sinasabing nagpapawalang-sala sa mga masasamang espiritu.">Isang espada na kumikinang ng liwanag. Sinasabing nagpapawalang-sala sa mga masasamang espiritu.</span></td>
+                </tr>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star4/120/120.jpg" alt="Star Item 4" class="star-img"></td>
+                    <td><span class="star-name clickable" data-text="Singsing ng Kapangyarihan">Singsing ng Kapangyarihan</span></td>
+                    <td><span class="star-rating">★★★★★</span></td>
+                    <td><span class="star-desc clickable" data-text="Isang singsing na nagbibigay ng kapangyarihan sa nagmamay-ari na kontrolin ang mga elemento.">Isang singsing na nagbibigay ng kapangyarihan sa nagmamay-ari na kontrolin ang mga elemento.</span></td>
+                </tr>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star5/120/120.jpg" alt="Star Item 5" class="star-img"></td>
+                    <td><span class="star-name clickable" data-text="Bote ng Hapis">Bote ng Hapis</span></td>
+                    <td><span class="star-rating">★★★★★</span></td>
+                    <td><span class="star-desc clickable" data-text="Isang bote na maaaring maglagay ng anumang espiritu o nilalang. May kapangyarihang kontrolin ang nilalang sa loob.">Isang bote na maaaring maglagay ng anumang espiritu o nilalang. May kapangyarihang kontrolin ang nilalang sa loob.</span></td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        // Voice selection
+        let selectedVoice = null;
+        let maleVoiceIndex = -1;
+        let femaleVoiceIndex = -1;
+        
+        // Load voices
+        function loadVoices() {
+            const voices = speechSynthesis.getVoices();
+            
+            // Find Filipino/Tagalog voices if available
+            for (let i = 0; i < voices.length; i++) {
+                const voice = voices[i];
+                if (voice.lang.includes('fil') || voice.lang.includes('tl')) {
+                    if (voice.name.includes('Male') || voice.name.includes('male')) {
+                        maleVoiceIndex = i;
+                    } else if (voice.name.includes('Female') || voice.name.includes('female')) {
+                        femaleVoiceIndex = i;
+                    }
+                }
+                
+                // Fallback to English voices if no Filipino voices found
+                if (maleVoiceIndex === -1 && voice.lang.includes('en') && (voice.name.includes('Male') || voice.name.includes('David') || voice.name.includes('Alex'))) {
+                    maleVoiceIndex = i;
+                }
+                
+                if (femaleVoiceIndex === -1 && voice.lang.includes('en') && (voice.name.includes('Female') || voice.name.includes('Karen') || voice.name.includes('Samantha'))) {
+                    femaleVoiceIndex = i;
+                }
+            }
+            
+            // Default to female voice if available
+            if (femaleVoiceIndex !== -1) {
+                selectedVoice = voices[femaleVoiceIndex];
+                document.getElementById('femaleVoice').classList.add('active');
+            } else if (maleVoiceIndex !== -1) {
+                selectedVoice = voices[maleVoiceIndex];
+                document.getElementById('maleVoice').classList.add('active');
+            }
+        }
+        
+        // Ensure voices are loaded
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = loadVoices;
+        }
+        
+        // Initial load
+        loadVoices();
+        
+        // Voice selection buttons
+        document.getElementById('maleVoice').addEventListener('click', function() {
+            const voices = speechSynthesis.getVoices();
+            if (maleVoiceIndex !== -1) {
+                selectedVoice = voices[maleVoiceIndex];
+                document.getElementById('maleVoice').classList.add('active');
+                document.getElementById('femaleVoice').classList.remove('active');
+                speak("Lalaking boses ang napili.");
+            }
+        });
+        
+        document.getElementById('femaleVoice').addEventListener('click', function() {
+            const voices = speechSynthesis.getVoices();
+            if (femaleVoiceIndex !== -1) {
+                selectedVoice = voices[femaleVoiceIndex];
+                document.getElementById('femaleVoice').classList.add('active');
+                document.getElementById('maleVoice').classList.remove('active');
+                speak("Babaeng boses ang napili.");
+            }
+        });
+        
+        // Text to speech function
+        function speak(text) {
+            if (speechSynthesis.speaking) {
+                speechSynthesis.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.lang = 'fil-PH'; // Filipino language
+            
+            if (selectedVoice) {
+                utterance.voice = selectedVoice;
+            }
+            
+            utterance.rate = 0.9; // Slightly slower for better Tagalog pronunciation
+            utterance.pitch = 1.0;
+            utterance.volume = 1.0;
+            
+            speechSynthesis.speak(utterance);
+        }
+        
+        // Add click event to all clickable elements
+        document.querySelectorAll('.clickable').forEach(element => {
+            element.addEventListener('click', function() {
+                const text = this.getAttribute('data-text');
+                speak(text);
+                
+                // Add glow effect when clicked
+                this.classList.add('glow-effect');
+                setTimeout(() => {
+                    this.classList.remove('glow-effect');
+                }, 2000);
+            });
+        });
+        
+        // Add click event to images
+        document.querySelectorAll('.star-img').forEach(img => {
+            img.addEventListener('click', function() {
+                const altText = this.getAttribute('alt');
+                const parentRow = this.closest('tr');
+                const nameElement = parentRow.querySelector('.star-name');
+                const name = nameElement.getAttribute('data-text');
+                
+                speak(`Ito ang larawan ng ${name}.`);
+                
+                // Add glow effect when clicked
+                this.classList.add('glow-effect');
+                setTimeout(() => {
+                    this.classList.remove('glow-effect');
+                }, 2000);
+            });
+        });
+        
+        // Add hover sound effect (optional enhancement)
+        document.querySelectorAll('.star-name, .star-desc').forEach(element => {
+            element.addEventListener('mouseenter', function() {
+                this.style.cursor = 'pointer';
+            });
+        });
+    </script>
+</body>
+</html>
